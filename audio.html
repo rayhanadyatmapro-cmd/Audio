@@ -6,23 +6,24 @@
 </head>
 <body>
 
-  <h3>Audio 1: Intro Podcast</h3>
-  <audio controls>
-    <source src="loop.mp3" type="audio/mpeg">
-    Browser kamu tidak mendukung pemutar audio.
-  </audio>
-
-  <h3>Audio 2: Pengingat Fokus</h3>
-  <audio controls loop>
-    <source src="barang.mp3" type="audio/mpeg">
-    Browser kamu tidak mendukung pemutar audio.
-  </audio>
-
-<h3>Lagu Favorit No. 3</h3>
-<audio controls muted>
-  <source src="favorit.mp3" type="audio/mpeg">
-  Browser kamu tidak mendukung pemutar audio.
+  <<h3>Audio 1</h3>
+<audio controls preload="metadata">
+  <source src="audio1.mp3" type="audio/mpeg">
+  Browser kamu tidak mendukung elemen pemutar audio.
 </audio>
+
+<h3>Audio 2: Pengingat Fokus</h3>
+<audio controls loop preload="metadata">
+  <source src="barang.mp3" type="audio/mpeg">
+  Browser kamu tidak mendukung elemen pemutar audio.
+</audio>
+
+<h3>Audio 3: Lagu Favorit</h3>
+<audio controls muted preload="metadata">
+  <source src="favorit.mp3" type="audio/mpeg">
+  Browser kamu tidak mendukung elemen pemutar audio.
+</audio>
+
 
 
 </body>
